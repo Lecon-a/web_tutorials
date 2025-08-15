@@ -1,0 +1,1 @@
+# alatan_assets
