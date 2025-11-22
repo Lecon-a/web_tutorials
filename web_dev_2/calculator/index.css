@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5rem;
+}
+
+.container {
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    border: 1px solid #ccc;
+    background-color: #ccc;
+    border-radius: 5px;
+}
+
+.copyright {
+    text-align: right;
+    font-size: 10px;
+    margin: 4px;
+}
+
+.title {
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: left;
+}
+
+.sp, .numbers {
+    cursor: pointer;
+}
+
+.rows {
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 3px;
+}
+
+.input {
+    width: 100%;
+    height: 32px;
+    font-size: 1.5rem;
+    padding: 2px 1px;
+    margin-bottom: .5rem;
+    margin-top: 5px;
+    outline: none;
+    border: inset;
+}
+
+.sp, .numbers {
+    flex: 1;
+    height: 2.5rem;
+    border-radius: 5px;
+}
+
+button {
+    outline: none;
+    border: none;
+}
+
+.op, .equal_to {
+    background-color: orange;
+}
+
+.exponential, .modulus {
+    background-color: #eee;
+}
+
+.numbers, .dot, .plus_or_minus {
+    background-color: #fff;
+}
