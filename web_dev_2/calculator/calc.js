@@ -7,10 +7,14 @@ const clearButton = document.getElementsByClassName("clear")[0];
 const piButton = document.getElementsByClassName("pi")[0];
 const dotButton = document.getElementsByClassName("dot")[0];
 const sinButton = document.getElementsByClassName("sin")[0];
+const radButton = document.getElementsByClassName("rad")[0];
+const modeIndicator = document.getElementsByClassName("mode-indicator")[0];
 
 var prevOp = '';
 var firstNum = 0;
 var dotCount = 0;
+var isRad = false;
+var angle = null;
 
 clearButton.addEventListener("click", () => { 
     display.value = "0";
@@ -64,12 +68,36 @@ piButton.addEventListener("click", () => {
     }
 });
 
+radButton.addEventListener("click", () => {
+    isRad = !isRad;
+    modeIndicator.innerHTML = isRad ? "DEG" : "RAD";
+ });
+
 sinButton.addEventListener("click", () => {
-    if (display.value === '0') {
-        display.value = "sin(" + display.value + ") = " + Math.sin(0);
+    if (angle === null) {
+        angle = display.value;
+    }
+
+    let result;
+    if (isRad) { 
+        if (angle === '0') {
+            // radians to degrees conversion
+            result = Math.sin(0 * Math.PI / 180)
+            display.value = "sin(" + angle + ") = " + result.toFixed(4);
+        } else {
+            ;
+            result = Math.sin(parseFloat(angle) * Math.PI / 180);
+            display.value = "sin(" + angle + ") = " + result.toFixed(4);
+        }
     } else {
-        let angle = parseFloat(display.value);
-        display.value = "sin(" + angle + ") = " + Math.sin(angle);
+        if (angle === '0') {
+            //  radians
+            result = Math.sin(0);
+            display.value = "sin(" + angle + ") = " + result.toFixed(4);
+        } else {
+            result = Math.sin(parseFloat(angle));
+            display.value = "sin(" + angle + ") = " + result.toFixed(4);
+        }
     }
  })
 

@@ -60,6 +60,14 @@ body {
     border-radius: 5px;
 }
 
+.mode-indicator {
+    font-size: 12px;
+    text-align: right;
+    padding: 0 5px;
+    color: red;
+    text-transform: lowercase;
+}
+
 button {
     outline: none;
     border: none;
