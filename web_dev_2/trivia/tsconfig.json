@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "baseUrl": ".", // added for path aliasing
     "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
@@ -28,7 +29,9 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
-    "**/*.mts"
-, "app/page.jsx", "app/layout.jsx"  ],
+    "**/*.mts",
+    "app/layout.tsx",
+    "app/page.tsx"
+  ],
   "exclude": ["node_modules"]
 }

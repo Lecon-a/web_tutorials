@@ -39,16 +39,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# external
-../spa_products/
-../spadequeue/
-../spaicthub/
-../spait-website/
-../sunday-eman/
-../waste_classification/
-../web_dev/
-ai/
-trivia-vite/
-trivia/
-../zpa/
