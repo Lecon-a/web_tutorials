@@ -11,8 +11,8 @@ function Login({ setIsLoggedIn }) {
     const handleLogin = (e) => {
         e.preventDefault()
 
-        if (userAccount.username === userCredential.username
-            && userAccount.password === userCredential.password) {
+        if (userAccount[0].username === userCredential.username
+            && userAccount[0].password === userCredential.password) {
                 setIsLoggedIn(true);
         } else {
             alert("Credential is invalid")
