@@ -5,7 +5,7 @@ import Dashboard from './pages/Dashboard'
 function App() {
 
     // useState to manage authentication state
-    const [isLoggedIn, setIsLoggedIn] = useState(false) 
+    const [isLoggedIn, setIsLoggedIn] = useState(true) 
 
     // Conditional rendering based on authentication state
     let content; // Variable to hold the content to be rendered
